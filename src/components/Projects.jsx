@@ -6,35 +6,35 @@ import portfolio from "../assets/images/portfolio.png";
 import fraud from "../assets/images/fraud.png";
 
 function Projects() {
-  const projects = [
-    {
-      title: "ShopEase",
-      description:
-        "A responsive e-commerce website with product search, category filter, shopping cart and checkout.",
-      tech: ["HTML", "CSS", "JavaScript", "Bootstrap"],
-      image: shopease,
-      github: "https://github.com/precymichel/ecommerce-website",
-      demo: "#",
-    },
-    {
-      title: "Personal Portfolio",
-      description:
-        "A modern responsive portfolio website built using React and Tailwind CSS.",
-      tech: ["React", "Tailwind", "JavaScript"],
-      image: portfolio,
-      github: "https://github.com/precymichel",
-      demo: "#",
-    },
-    {
-      title: "Credit Card Fraud Detection",
-      description:
-        "Machine Learning project to detect fraudulent transactions using Python.",
-      tech: ["Python", "Pandas", "Scikit-learn"],
-      image: fraud,
-      github: "https://github.com/precymichel/credit-card-fraud-detection",
-      demo: "#",
-    },
-  ];
+const projects = [
+  {
+    title: "AI System Monitor",
+    description:
+      "A real-time system monitoring application using Python, Streamlit and Machine Learning.",
+    tech: ["Python", "Streamlit", "Machine Learning"],
+    image: shopease,
+    github: "https://github.com/precymichel/Ai-System-Monitor",
+    demo: "https://ai-system-monitor-306n.onrender.com",
+  },
+  {
+    title: "NOVA AI Knowledge Assistant",
+    description:
+      "An AI-powered knowledge assistant using RAG, FastAPI and React.",
+    tech: ["React", "Python", "FastAPI", "ChromaDB"],
+    image: portfolio,
+    github: "https://github.com/precymichel/nova-ai-knowledge-assistant",
+    demo: "#",
+  },
+  {
+    title: "ProxiSpeak",
+    description:
+      "A full-stack virtual office application with real-time communication and proximity features.",
+    tech: ["React", "Node.js", "Socket.IO", "MongoDB"],
+    image: fraud,
+    github: "https://github.com/precymichel/Proxispeak--Fullstack-app",
+    demo: "https://proxispeak-beige.vercel.app",
+  },
+];
 
   return (
      <section
