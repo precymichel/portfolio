@@ -57,7 +57,7 @@ function Education() {
           </p>
 
           <span className="inline-block mt-6 bg-indigo-600 px-4 py-2 rounded-full">
-            CGPA : 8.6
+            CGPA : 8.84
           </span>
 
         </motion.div>
