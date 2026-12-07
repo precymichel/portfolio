@@ -71,7 +71,7 @@ function About() {
         </motion.div>
 
         <h3 className="text-3xl font-bold text-white mb-6">
-          Frontend Developer
+          Software Developer
         </h3>
 
         <p className="text-gray-300 leading-8 text-lg">
