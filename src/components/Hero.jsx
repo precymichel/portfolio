@@ -41,7 +41,7 @@ function Hero() {
             </h1>
 
             <h2 className="mt-5 text-xl md:text-2xl font-semibold text-cyan-400">
-              Frontend Developer | React Learner
+              Software Developer | Fullstack Developer
             </h2>
 
             {/* Status Badge */}
@@ -60,7 +60,7 @@ function Hero() {
     <span className="availability-dot"></span>
 
     <p className="availability-text">
-      Available for Frontend Developer Roles
+      Available for Software Developer Roles
     </p>
 
   </motion.div>
