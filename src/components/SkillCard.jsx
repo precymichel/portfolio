@@ -1,3 +1,4 @@
+
 import { motion } from "framer-motion";
 import {
   FaHtml5,
@@ -9,12 +10,12 @@ import {
 } from "react-icons/fa";
 
 const icons = {
-  HTML: <FaHtml5 className="text-orange-500 text-5xl" />,
-  CSS: <FaCss3Alt className="text-blue-500 text-5xl" />,
-  JavaScript: <FaJs className="text-yellow-400 text-5xl" />,
-  React: <FaReact className="text-cyan-400 text-5xl" />,
-  Python: <FaPython className="text-green-400 text-5xl" />,
-  SQL: <FaDatabase className="text-purple-400 text-5xl" />,
+  HTML: <FaHtml5 className="text-orange-500 text-3xl" />,
+  CSS: <FaCss3Alt className="text-blue-500 text-3xl" />,
+  JavaScript: <FaJs className="text-yellow-400 text-3xl" />,
+  React: <FaReact className="text-cyan-400 text-3xl" />,
+  Python: <FaPython className="text-green-400 text-3xl" />,
+  SQL: <FaDatabase className="text-purple-400 text-3xl" />,
 };
 
 function SkillCard({ skill, percentage }) {
@@ -24,18 +25,18 @@ function SkillCard({ skill, percentage }) {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
       whileHover={{
-        y: -15,
-        scale: 1.05,
+        y: -5,
+        scale: 1.02,
         rotate: 1,
       }}
       transition={{
         duration: 0.5,
       }}
-      className="relative overflow-hidden rounded-3xl
+      className="relative overflow-hidden rounded-xl
       bg-white/10 backdrop-blur-xl
       border border-white/20
-      p-8
-      shadow-2xl
+      p-4 max-w-xs mx-auto w-full
+      shadow-xl
       group"
     >
       {/* Animated Glow */}
@@ -54,11 +55,11 @@ function SkillCard({ skill, percentage }) {
         {icons[skill]}
       </motion.div>
 
-      <h3 className="text-2xl font-bold text-center mt-6 text-white">
+      <h3 className="text-lg font-bold text-center mt-3 text-white">
         {skill}
       </h3>
 
-      <div className="mt-6">
+      <div className="mt-4">
         <div className="flex justify-between text-gray-300 mb-2">
           <span>Skill Level</span>
           <span>{percentage}%</span>
