@@ -76,8 +76,9 @@ function About() {
 
         <p className="text-gray-300 leading-8 text-lg">
 
-         I'm a passionate Software Developer and 2026 CSE graduate, skilled in Python, React.js, JavaScript, Node.js, and SQL.
-        I enjoy building innovative web applications, solving problems, and turning ideas into real-world solutions.
+I'm a passionate Software Developer and B.Tech Computer Science graduate (2026) with an interest in building responsive web applications, scalable software solutions, and AI-powered applications.
+I work with Python, Java, JavaScript, React.js, HTML, CSS, and SQL. I enjoy solving problems, learning new technologies, and transforming ideas into practical applications.
+Let's build something meaningful together!
 
          </p>
       </motion.div>
