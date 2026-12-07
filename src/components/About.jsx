@@ -76,10 +76,8 @@ function About() {
 
         <p className="text-gray-300 leading-8 text-lg">
 
-          I enjoy creating modern, responsive and user-friendly web
-          applications using React, JavaScript, HTML and CSS.
-          My passion is transforming ideas into engaging digital
-          experiences through clean code and thoughtful design.
+         I'm a passionate Software Developer and 2026 CSE graduate, skilled in Python, React.js, JavaScript, Node.js, and SQL.
+        I enjoy building innovative web applications, solving problems, and turning ideas into real-world solutions.
 
          </p>
       </motion.div>
