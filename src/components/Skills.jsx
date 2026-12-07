@@ -18,6 +18,10 @@ function Skills() {
         <SkillCard skill="React" percentage={80} />
         <SkillCard skill="Python" percentage={85} />
         <SkillCard skill="SQL" percentage={80} />
+       <SkillCard skill="Node.js" percentage={75} />
+<SkillCard skill="Express.js" percentage={70} />
+<SkillCard skill="PostgreSQL" percentage={75} />
+<SkillCard skill="MongoDB" percentage={75} />
       </div>
     </section>
   );
